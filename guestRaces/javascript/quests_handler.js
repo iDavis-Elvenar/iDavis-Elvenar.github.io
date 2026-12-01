@@ -142,13 +142,13 @@ function displayQuests() {
                     let parts = rewardStr.split(" ");
                     let amount = parts[0];
                     let type = parts[1];
-                    if (type && type.startsWith("rsk_")) {
+                    if (type && type.toLowerCase().startsWith("rsk_")) {
                         return `${amount} <a href="https://idavis-elvenar.com/tomes.html#${type}" target="_blank">
                                     <img src="https://i.ibb.co/5rzQfnT/rsk-misc.png" width="24" height="24" alt="${type}" style="vertical-align: middle;">
                                 </a>`;
                     }
                     let cleanAmount = amount.substring(0, amount.length - 1);
-                    let icon = goods_icons[type] || '';
+                    let icon = getGoodsIconCaseInsensitive(type);
                     return `${cleanAmount} ${icon}`;
                 }
                 rewards.innerHTML = grQuests[guestRace][quest - 1]["rewards"]
@@ -314,4 +314,22 @@ function insertQuestsAd(questNumber, parent) {
         tr.appendChild(td);
         parent.appendChild(tr);
     }
+}
+// Case-insensitive lookup v goods_icons (napr. INS_RF_CN_33 vs ins_rf_cn_33)
+var goodsIconsLowerCaseMap = null;
+function getGoodsIconCaseInsensitive(type) {
+    if (!type) {
+        return '';
+    }
+    if (goods_icons[type] !== undefined) {
+        return goods_icons[type];
+    }
+    if (goodsIconsLowerCaseMap === null) {
+        goodsIconsLowerCaseMap = {};
+        for (const key of Object.keys(goods_icons)) {
+            goodsIconsLowerCaseMap[key.toLowerCase()] = key;
+        }
+    }
+    const matchedKey = goodsIconsLowerCaseMap[type.toLowerCase()];
+    return matchedKey !== undefined ? goods_icons[matchedKey] : '';
 }

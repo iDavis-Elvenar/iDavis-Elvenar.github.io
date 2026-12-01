@@ -1,5 +1,9 @@
 var dailyPrizes = {
 
+    "scroll_sorcerers_xxvii_": [
+        "Key sorting rotunda"
+    ],
+
     "shuffle_postal_xxvi_": [
         "INS_KP_AW_30",
         "A_Evt_Exp_Shuffle_Postal_XXVI_Yeti_Signal_Car",
