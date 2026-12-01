@@ -1,8 +1,8 @@
 var eventStartDates = { 
     "shuffle_postal_xxvi_": {
         "live": {
-            "start_date": "__ _ 2026",
-            "end_date": "__ _ 2026"
+            "start_date": "December 4th 2026",
+            "end_date": "January 4th 2027"
         },
         "beta": {
             "start_date": "October 12th 2026",
