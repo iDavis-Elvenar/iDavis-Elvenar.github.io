@@ -1,4 +1,7 @@
 var images_buildings = {
+    "A_Evt_Evo_Scroll_Sorcerers_XXVII_Hall_of_Misplaced_Doors":"https://i.ibb.co/jv9VFZxv/hall-of-misplaced-doors.png",
+    "A_Evt_Exp_Scroll_Sorcerers_XXVII_Wayward_Portal_Stop":"https://i.ibb.co/PZw7Zd45/wayward-portal-stop.png",
+    "A_Evt_Exp_Scroll_Sorcerers_XXVII_Key_Sorting_Rotunda":"https://i.ibb.co/LXY19vmG/key-sorting-rotunda.png",
     "A_Evt_Evo_Shuffle_Postal_XXVI_Grand_Parcel_Dispatch":"https://i.ibb.co/hRNxkGxq/grand-parcel-dispatch.png",
     "A_Evt_Exp_Shuffle_Postal_XXVI_Yeti_Signal_Car":"https://i.ibb.co/VW90X8g3/yeti-signal-car.png",
     "A_Evt_Shuffle_Postal_XXVI_Runaway_Gift_Ramp":"https://i.ibb.co/0yNqK7xF/runaway-gift-ramp.png",

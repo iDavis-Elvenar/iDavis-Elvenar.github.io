@@ -1530,7 +1530,7 @@ function shouldShowQuestDownloadButton(selectedEvent) {
     today.setHours(0, 0, 0, 0);
 
     let twoDaysBeforeLiveStart = new Date(liveStartDate);
-    twoDaysBeforeLiveStart.setDate(twoDaysBeforeLiveStart.getDate() - 2);
+    twoDaysBeforeLiveStart.setDate(twoDaysBeforeLiveStart.getDate() - 1);
 
     return today >= twoDaysBeforeLiveStart;
 }

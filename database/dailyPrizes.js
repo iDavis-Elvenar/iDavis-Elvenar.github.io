@@ -1,7 +1,9 @@
 var dailyPrizes = {
 
     "scroll_sorcerers_xxvii_": [
-        "Key sorting rotunda"
+        "A_Evt_Exp_Scroll_Sorcerers_XXVII_Key_Sorting_Rotunda",
+        "INS_KP_{20}",
+        "A_Evt_January_XXIII_Experimental_Distillery",
     ],
 
     "shuffle_postal_xxvi_": [

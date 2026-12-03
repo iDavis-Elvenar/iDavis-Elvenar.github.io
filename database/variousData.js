@@ -125,6 +125,7 @@ let eventBanners = {
     "theater_zodiac_xxvi_": "https://i.ibb.co/v47tqQdf/EL-akcia-jese-2026-banner.png",
     "theater_yulecat_xxvi_": "https://i.ibb.co/GgHY98b/EL-akcia-okt-ber-2026-banner.png",
     "shuffle_postal_xxvi_": "https://i.ibb.co/RpgzMDbZ/EL-akcia-zima-2026-banner.png",
+    "scroll_sorcerers_xxvii_": "https://i.ibb.co/gL0x1F12/EL-akcia-janu-r-2027-banner.png",
 }
 
 let eventVideos = {
@@ -208,6 +209,7 @@ let eventBetaStarts = { // MM/DD/YYYY
     "theater_zodiac_xxvi_": "08/06/2026",
     "theater_yulecat_xxvi_": "09/02/2026",
     "shuffle_postal_xxvi_": "10/12/2026",
+    "scroll_sorcerers_xxvii_": "12/01/2026",
 }
 
 let questsLinks = {
@@ -260,6 +262,7 @@ let questsLinks = {
     "theater_zodiac_xxvi_": "bit.ly/VeloriasPaintedWings2026",
     "theater_yulecat_xxvi_": "bit.ly/RipplesOfAutumn2026",
     "shuffle_postal_xxvi_": "bit.ly/WinterMagic2026",
+    "scroll_sorcerers_xxvii_": "bit.ly/WanderingThreshold2027",
 }
 
 let eventsDurations = {
@@ -312,6 +315,7 @@ let eventsDurations = {
     "theater_zodiac_xxvi_": 20,
     "theater_yulecat_xxvi_": 20,
     "shuffle_postal_xxvi_": 31,
+    "scroll_sorcerers_xxvii_": 21,
 }
 
 let evoUpgradeCosts = {
@@ -377,6 +381,7 @@ let evoUpgradeCosts = {
     "A_Evt_Evo_Merge_Kitchen_XXVI_Boarback_Cookwagon": "ins_evo_merge_kitchen_xxvi",
     "A_Evt_Evo_Theater_Zodiac_XXVI_Veloria_The_Painted_Starwing": "ins_evo_theater_zodiac_xxvi",
     "A_Evt_Evo_Shuffle_Postal_XXVI_Grand_Parcel_Dispatch": "ins_evo_shuffle_postal_xxvi",
+    "A_Evt_Evo_Scroll_Sorcerers_XXVII_Hall_of_Misplaced_Doors": "ins_evo_scroll_sorcerers_xxvii",
 }
 
 var artifacts = {
@@ -437,6 +442,7 @@ var artifacts = {
     "ins_evo_merge_kitchen_xxvi": {"name": "Boarback Cookwagon Artifact", "img": "https://i.ibb.co/jvVHcPFT/ins-evo-merge-kitchen-xxvi.png"},
     "ins_evo_theater_zodiac_xxvi": {"name": "Veloria, The Painted Starwing Artifact", "img": "https://i.ibb.co/1Jrqj1DH/ins-evo-theater-zodiac-xxvi.png"},
     "ins_evo_shuffle_postal_xxvi": {"name": "Grand Parcel Dispatch Artifact", "img": "https://i.ibb.co/hR355LgD/ins-evo-shuffle-postal-xxvi.png"},
+    "ins_evo_scroll_sorcerers_xxvii": {"name": "Hall of Misplaced Doors Artifact", "img": "https://i.ibb.co/mVVdn81r/ins-evo-scroll-sorcerers-xxvii.png"},
 }
 
 let guardianUpgradeCosts = {
@@ -626,6 +632,7 @@ var eventsInfoIcons = {
     "theater_zodiac_xxvi_": {"img_width": "28", "img_style": "margin-left: -1px; margin-right: 11px; position: relative;"},
     "theater_yulecat_xxvi_": {"img_width": "28", "img_style": "margin-left: -1px; margin-right: 10px; position: relative;"},
     "shuffle_postal_xxvi_": {"img_width": "28", "img_style": "margin-left: -1px; margin-right: 10px; position: relative;"},
+    "scroll_sorcerers_xxvii_": {"img_width": "28", "img_style": "margin-left: -1px; margin-right: 10px; position: relative;"},
 }
 
 var featureFlagsInitialEvents = {
@@ -660,6 +667,7 @@ var eventsPaybackIcons = {
     "theater_zodiac_xxvi_": "https://i.ibb.co/YWgvz91/event-payback.png",
     "theater_yulecat_xxvi_": "https://i.ibb.co/DP5Zc9KN/event-payback.png",
     "shuffle_postal_xxvi_": "https://i.ibb.co/gb1xL9T/event-payback.png",
+    "scroll_sorcerers_xxvii_": "https://i.ibb.co/Jpb1pXB/event-payback.png",
 }
 
 var eventsAvatars = {
@@ -724,6 +732,8 @@ var eventsAvatars = {
     "portraitSeasonSecretsXxviC1": "https://i.ibb.co/xtq433Ry/portrait-season-secrets-xxvi-c1.png",
     "portraitEvtShufflePostalXxviF1": "https://i.ibb.co/kV0kt6MG/portrait-evt-shuffle-postal-xxvi-f1.png",
     "portraitEvtShufflePostalXxviM1": "https://i.ibb.co/rfHqCZFR/portrait-evt-shuffle-postal-xxvi-m1.png",
+    "portraitEvtScrollSorcerersXxviiF1": "https://i.ibb.co/39ZbH6Fk/portrait-evt-scroll-sorcerers-xxvii-f1.png",
+    "portraitEvtScrollSorcerersXxviiM1": "https://i.ibb.co/RTJkwCXW/portrait-evt-scroll-sorcerers-xxvii-m1.png",
 }
 
 var leaguesBanners = {
@@ -743,6 +753,9 @@ var baseTabsEvents = [
 ] 
 
 var additionalTabsEvents = {
+    "scroll_sorcerers_xxvii_": [
+        {"id":"beacons", "name":"Beacons", "img":"https://i.ibb.co/rv5vH4Z/chest8.png", "img_width":"29", "img_style":"margin-left: -1px; margin-right: 10px; margin-bottom: 3px; margin-top: -4px; position: relative;", "href":"#beacons", "file":"beacons.html", "releaseDate":"12/07/2025"},
+    ],
     "theater_yulecat_xxvi_": [
         {"id":"chests", "name":"Chests", "img":"https://i.ibb.co/7JJYYYTF/chest-8.png", "img_width":"28", "img_style":"margin-left: 0px; margin-right: 10px; margin-bottom: 3px; position: relative;", "href":"#spheres", "file":"chests.html", "releaseDate":"10/08/2025"},
     ],

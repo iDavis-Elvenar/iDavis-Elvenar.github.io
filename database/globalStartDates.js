@@ -1,4 +1,14 @@
 var eventStartDates = { 
+    "scroll_sorcerers_xxvii_": {
+        "live": {
+            "start_date": "__ _ 2026",
+            "end_date": "__ _ 2026"
+        },
+        "beta": {
+            "start_date": "December 1st 2026",
+            "end_date": "December 22nd 2026"
+        }
+    },
     "shuffle_postal_xxvi_": {
         "live": {
             "start_date": "December 4th 2026",

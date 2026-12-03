@@ -1,5 +1,8 @@
 var allEvents = {
     "all_buildings" : { //NAME,ID,SELECTED,DISABLED == HIDDEN
+        "2027" : [
+            ["The Wandering Threshold","scroll_sorcerers_xxvii_",false,false],
+        ],
         "2026" : [
             ["Winter Magic","shuffle_postal_xxvi_",true,false],
             ["Ripples of Autumn","theater_yulecat_xxvi_",false,false],
@@ -88,6 +91,9 @@ var allEvents = {
         ]
     },
     "all_events" : {
+        "2027" : [
+            ["The Wandering Threshold","scroll_sorcerers_xxvii_",false,false],
+        ],
         "2026" : [
             ["Winter Magic","shuffle_postal_xxvi_",true,false],
             ["Ripples of Autumn","theater_yulecat_xxvi_",false,false],
