@@ -7,8 +7,8 @@ var baseTabsGuestRaces = [
 var additionalTabsGuestRaces = {
     "ch26": [
         {"id":"settlement", "name":"Settlement", "img":"various_settlement", "img_width":"28", "img_style":"margin-left: 0px; margin-right: 10px; position: relative;", "href":"#settlement", "file":"settlement.html"},
-        {"id":"layouts", "name":"Layouts", "img":"https://i.ibb.co/z8pjTPh/layouts.png", "img_width":"28", "img_style":"margin-left: 0px; margin-right: 10px; position: relative;", "href":"#layouts", "file":"layouts.html"},
-        {"id":"wonders", "name":"Wonders", "img":"https://cz.wiki.elvenar.com/images/d/d3/AncientWonder.png", "img_width":"28", "img_style":"margin-left: 0px; margin-right: 10px; position: relative;", "href":"#wonders", "file":"wonders.html"},
+        {"id":"layouts", "name":"Layouts", "img":"https://i.ibb.co/x81Kb75w/ch26-layouts.png", "img_width":"28", "img_style":"margin-left: 0px; margin-right: 10px; position: relative;", "href":"#layouts", "file":"layouts.html"},
+        {"id":"wonders", "name":"Wonders", "img":"https://i.ibb.co/sdgvkw5W/ch26-aws.png", "img_width":"28", "img_style":"margin-left: 0px; margin-right: 10px; position: relative;", "href":"#wonders", "file":"wonders.html"},
     ],
     "ch25": [
         {"id":"settlement", "name":"Settlement", "img":"various_settlement", "img_width":"28", "img_style":"margin-left: 0px; margin-right: 10px; position: relative;", "href":"#settlement", "file":"settlement.html"},
@@ -157,5 +157,5 @@ var settlementIcons = {
     "ch23": "https://i.ibb.co/d975hJ3/settlement-ch23.png",
     "ch24": "https://i.ibb.co/1GNtXbPB/settlement-ch24.png",
     "ch25": "https://i.ibb.co/ksG9ytmG/settlement-ch25.png",
-    "ch26": "https://assets.elvenar-tools.com/techtree/portal.webp",
+    "ch26": "https://i.ibb.co/hJTwtGZt/settlement-ch26.png",
 }
