@@ -190,7 +190,7 @@ var notifications = {
         <hr>
         <p>Hello!</p>
         <p>
-        Elvenar Tools now has a new addition: <a href="https://elvenar-tools.com/cauldron-calculator" target="_blank" class="alert-link">Cauldron Calculator</a>!
+        Elvenar Tools now has a new addition: <a href="https://cauldron-calculator.github.io/" target="_blank" class="alert-link">Cauldron Calculator</a>!
         </p>
         <p>
         It finds the best Cauldron recipe for the effects you want and shows the exact chances and Witch Point cost before you brew, using the same rules as the game.
@@ -201,7 +201,6 @@ var notifications = {
         <li>See the ingredients in the cheapest order to add them, the success rate and the chance of each effect</li>
         <li>Takes your Witch Points, Valorian School of Sorcery level and this week's premium ingredients into account</li>
         <li>Use <b>Manual mode</b> to try your own recipes, just like in the game</li>
-        <li>With the latest update of the <b>Elvenar Tools Extension</b>, you can open the calculator straight from the extension, and all your cauldron settings are filled in automatically</li>
         </ul>
         </p>
         <p>I hope you will find this new addition helpful. As always, you can find a permanent link for it under the <b>More</b> in this website.</p>
@@ -209,7 +208,7 @@ var notifications = {
         "repeatAfter":172800,
         "style":"warning",
         "duration":120,
-        "active":false,
+        "active":true,
         "priority":150
     },
     "16":{  // NEW FEATURE ON THE WEBSITE #1
