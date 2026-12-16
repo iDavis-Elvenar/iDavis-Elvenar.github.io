@@ -151,7 +151,7 @@ var notifications = {
         "repeatAfter":172800,
         "style":"warning",
         "duration":120,
-        "active":true,
+        "active":false,
         "priority":150
     },
     "13":{  // NEW FEATURE ON THE WEBSITE #2
@@ -224,7 +224,7 @@ var notifications = {
         "repeatAfter":172800,
         "style":"warning",
         "duration":70,
-        "active":true,
+        "active":false,
         "priority":120
     },
     "17":{  // EVENT
