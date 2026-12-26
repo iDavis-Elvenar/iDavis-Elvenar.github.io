@@ -170,18 +170,23 @@ var notifications = {
     },
     "14":{  // FEEDBACK SURVEY
         "id":14,
-        "text":`<h4 class="alert-heading">📜 A Message from iDavis (January 1st) 📜</h4>
+        "text":`<h4 class="alert-heading">📜 A Message from iDavis 📜</h4>
         <hr>
-        <p>Hello, hello! Another year has passed, and I'd like to take a moment to look back and say thank you for the love you showed throughout 2025!</p>
-        <p>The iDavis-Elvenar website would not be the same without your continuous support, your valuable feedback, and your contributions to its growth by sharing
-        it with your friends and fellow players. This year, the website continued to be your #1 source for everything Elvenar, and at this pace, it will remain your go-to hub for all things Elvenar in 2026! Expect new updates
-        and features that will further enhance your gaming experience.</p>
-        <p>Thank you for reading, have fun with the game, and have a wonderful New Year 2026!</p>
+        <p>Hello!</p>
+        <p>I would like to take a moment to look back at 2026 and briefly share my vision for 2027.</p>
+        <p>In 2026, iDavis-Elvenar continued to be your #1 most visited fan site for Elvenar.</p>
+        <p>It will soon be one year since the launch of Elvenar Tools website, which has grown with many tools that make your in-game planning easier. It has built a loyal community of players, pushing the site to the amazing second spot
+        among all Elvenar fan websites.</p>
+        <p>A huge thank you goes out to everyone who shared my websites with your friends or fellows, installed the <a href="https://elvenar-tools.com/extension" target="_blank" class="alert-link">extension</a>,
+        or <a href="https://idavis-elvenar.com/donate-create.html" target="_blank" class="alert-link">supported the project directly</a>.</p>
+        <p>In 2027, both iDavis-Elvenar and Elvenar Tools will continue on their journey to provide you with all the information you need for the game, expanding with new guides and details. New events, chapters and game features are
+        ahead of us and my websites will always be the place where you find everything covered in full.</p>
+        <p>Thank you for your support, I wish you a successful 2027, and remember - it's a game, so make sure you have a lot of fun and make some good memories!</p>
         <p>iDavis</p>`,
         "repeatAfter":172800,
         "style":"warning",
         "duration":300,
-        "active":false,
+        "active":true,
         "priority":120
     },
     "15":{  // NEW FEATURE ON THE WEBSITE #3
